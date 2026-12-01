@@ -1,21 +1,20 @@
 <!-- Header -->
+<p align="center">
+  <img src="./assets/header.svg" alt="Karthikraj Sivakumar, software and AI engineer" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="./assets/header.svg" alt="Karthikraj Sivakumar, software and AI engineer" width="100%" />
-\</p>
+<p align="center">
+  <a href="https://techrajx.com">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=620&lines=Building+AI-powered+products+%40+Trax;CS+%40+NUS%2C+graduating+2027;I+build+things+people+actually+use." alt="Typing intro" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://techrajx.com](https://techrajx.com)">
-&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=620&lines=Building+AI-powered+products+%40+Trax;CS+%40+NUS%2C+graduating+2027;I+build+things+people+actually+use](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=20\&duration=3200\&pause=900\&color=4ADE80\&center=true\&vCenter=true\&width=620\&lines=Building+AI-powered+products+%40+Trax;CS+%40+NUS%2C+graduating+2027;I+build+things+people+actually+use)." alt="Typing intro" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://techrajx.com](https://techrajx.com)">\<img src="[https://img.shields.io/badge/techrajx.com-0c2a1c?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/techrajx.com-0c2a1c?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website" />\</a>
-&#x20; \<a href="[https://linkedin.com/in/techraj](https://linkedin.com/in/techraj)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>
-&#x20; \<a href="mailto\:skarthikraj0207\@gmail.com">\<img src="[https://img.shields.io/badge/Email-15803d?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-15803d?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />\</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=TechRaj&color=166534&style=for-the-badge&label=Profile+views](https://komarev.com/ghpvc/?username=TechRaj\&color=166534\&style=for-the-badge\&label=Profile+views)" alt="Profile views" />
-\</p>
+<p align="center">
+  <a href="https://techrajx.com"><img src="https://img.shields.io/badge/techrajx.com-0c2a1c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/techraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:skarthikraj0207@gmail.com"><img src="https://img.shields.io/badge/Email-15803d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=TechRaj&color=166534&style=for-the-badge&label=Profile+views" alt="Profile views" />
+</p>
 
 ---
 
@@ -51,6 +50,14 @@
 
 ### Activity
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=TechRaj&hide_border=true&background=06140E&stroke=1F3D2E&ring=4ADE80&fire=4ADE80&currStreakNum=ECFDF5&currStreakLabel=4ADE80&sideNums=ECFDF5&sideLabels=A7F3D0&dates=6B8F7B](https://streak-stats.demolab.com?user=TechRaj\&hide_border=true\&background=06140E\&stroke=1F3D2E\&ring=4ADE80\&fire=4ADE80\&currStreakNum=ECFDF5\&currStreakLabel=4ADE80\&sideNums=ECFDF5\&sideLabels=A7F3D0\&dates=6B8F7B)" alt="GitHub streak stats" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=TechRaj&hide_border=true&background=06140E&stroke=1F3D2E&ring=4ADE80&fire=4ADE80&currStreakNum=ECFDF5&currStreakLabel=4ADE80&sideNums=ECFDF5&sideLabels=A7F3D0&dates=6B8F7B" alt="GitHub streak stats" />
+</p>
 
-\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake-dark.svg)" />     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg)" />     \<img alt="Snake eating my contribution graph" src="[https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg)" />   \</picture> \</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/TechRaj/TechRaj/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
