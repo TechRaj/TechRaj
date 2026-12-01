@@ -23,20 +23,20 @@
 - 🏗️ Software engineering intern at [**Trax**](https://trax.co) in Toronto, making building regulations easy to navigate
 - 💸 Previously at **Perfingo**, making personal finance fun
 - 🎓 Computer Science @ **NUS**, graduating 2027. Co-founded NUS Computing's first AI society
-- 🚴 Away from the keyboard: bikes, trails and mountains. Former VP of Cycling at NUS Outdoor Adventures Club
+- 🚴 Away from the keyboard: bikes, trails and mountains
 - 📫 **Open to 2027 new-grad software and AI engineering roles**
 
 ### Stack
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,pytorch,postgres,redis,react,nextjs,flutter,docker,git&perline=12](https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,pytorch,postgres,redis,react,nextjs,flutter,docker,git\&perline=12)" alt="Python, TypeScript, Node.js, FastAPI, PyTorch, PostgreSQL, Redis, React, Next.js, Flutter, Docker, Git" />
-\</p>
-\<p align="center">
+</p>
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)" alt="LangChain" />
 &#x20; \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square\&logo=qdrant\&logoColor=white)" alt="Qdrant" />
 &#x20; \<img src="[https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white](https://img.shields.io/badge/Celery-37814A?style=flat-square\&logo=celery\&logoColor=white)" alt="Celery" />
 &#x20; \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" alt="OpenCV" />
-\</p>
+</p>
 
 ### Featured work
 
