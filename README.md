@@ -1,4 +1,4 @@
-\<!-- Header -->
+<!-- Header -->
 
 \<p align="center">
 &#x20; \<img src="./assets/header.svg" alt="Karthikraj Sivakumar, software and AI engineer" width="100%" />
