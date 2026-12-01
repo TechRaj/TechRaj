@@ -20,8 +20,8 @@
 
 ### About me
 
-- 🏗️ Software engineering intern at [**Trax**](https://trax.co) in Toronto, building AI-powered products and backend systems
-- 💸 Previously at **Perfingo**, building features for a personal finance app
+- 🏗️ Software engineering intern at [**Trax**](https://trax.co) in Toronto, making building regulations easy to navigate
+- 💸 Previously at **Perfingo**, making personal finance fun
 - 🎓 Computer Science @ **NUS**, graduating 2027. Co-founded NUS Computing's first AI society
 - 🚴 Away from the keyboard: bikes, trails and mountains. Former VP of Cycling at NUS Outdoor Adventures Club
 - 📫 **Open to 2027 new-grad software and AI engineering roles**
