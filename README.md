@@ -29,13 +29,14 @@
 ### Stack
 
 <p align="center">
-&#x20; <img src="[https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,pytorch,postgres,redis,react,nextjs,flutter,docker,git&perline=12](https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,pytorch,postgres,redis,react,nextjs,flutter,docker,git\&perline=12)" alt="Python, TypeScript, Node.js, FastAPI, PyTorch, PostgreSQL, Redis, React, Next.js, Flutter, Docker, Git" />
+  <img src="https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,pytorch,postgres,redis,react,nextjs,flutter,docker,git&perline=12" alt="Python, TypeScript, Node.js, FastAPI, PyTorch, PostgreSQL, Redis, React, Next.js, Flutter, Docker, Git" />
 </p>
+
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)" alt="LangChain" />
-&#x20; <img src="[https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square\&logo=qdrant\&logoColor=white)" alt="Qdrant" />
-&#x20; <img src="[https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white](https://img.shields.io/badge/Celery-37814A?style=flat-square\&logo=celery\&logoColor=white)" alt="Celery" />
-&#x20; <img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
 </p>
 
 ### Featured work
